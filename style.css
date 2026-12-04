@@ -1,0 +1,104 @@
+.body {
+    background-color: gray;
+}
+
+.container {
+    position: relative;
+    height: 200px;
+    width: 200px;
+    background-color: rgb(199, 199, 199);
+    margin: 200px auto;
+}
+
+.box {
+    position: absolute;
+    height: 80px;
+    width: 80px;
+}
+
+.box1 {
+    top: 15px;
+    left: 36px;
+    background-color: red;
+    z-index: 2;
+    transform: rotate(32deg);
+}
+
+.box2 {
+    top: 36px;
+    right: 8px;
+    background-color: rgb(98, 59, 161);
+    z-index: 4;
+    transform: rotate(87deg);
+}
+
+.box3 {
+    top: 105px;
+    left: 102px;
+    background-color: rgb(11, 168, 155);
+    z-index: 1;
+    transform: rotate(111deg);
+}
+
+.box4 {
+    top: 78px;
+    left: 13px;
+    background-color: rgb(136, 58, 126);
+    z-index: 2;
+    transform: rotate(156deg);
+}
+
+.circle {
+    position: absolute;
+    height: 80px;
+    width: 80px;
+    border-radius: 80px;
+}
+
+.circle1 {
+    background-color: black;
+    top: 98px;
+    left: 1px;
+    z-index: 2;
+}
+
+.circle2 {
+    background-color: rgb(77, 199, 230);
+    top: 8px;
+    left: 4px;
+    z-index: 1;
+}
+
+.circle3 {
+    background-color: rgb(141, 168, 66);
+    top: 81px;
+    left: 62px;
+    z-index: 1;
+}
+
+.circle4 {
+    background-color: rgb(87, 57, 75);
+    top: 100px;
+    left: 120px;
+    z-index: 2;
+}
+
+.block {
+    position: absolute;
+    height: 80px;
+    width: 120px;
+}
+
+.block1 {
+    top: 2px;
+    left: 76px;
+    background-color: aquamarine;
+    z-index: 1;
+}
+
+.block2 {
+    top: 110px;
+    left: 27px;
+    background-color: brown;
+    z-index: 1;
+}
